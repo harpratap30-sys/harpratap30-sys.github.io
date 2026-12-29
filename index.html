@@ -83,8 +83,8 @@ img{width:100%;height:auto;border:1px solid var(--line)}figcaption{font-size:15p
 <style>.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(24px,5vw,64px);margin-top:28px}.two h3{font-size:22px}.two p{margin-top:8px}@media(max-width:680px){.two{grid-template-columns:minmax(0,1fr)}}
 .more{padding-top:0}</style>
 </div></section>
-<section class="band more"><div class="in"><h2>More projects</h2><div class="two">
-<div><h3>12 V power supply</h3><p>Sized the parts for a regulated 12 V, 25 mA supply. Worked out that it stops regulating when the load drops below about 382 Ω.</p></div></div></div></section>
+<section class="band more"><div class="in"><h2>More projects</h2><div class="two"><div><h3>12 V power supply</h3><p>Designed a regulated 12 V, 25 mA supply and tested it in NI Multisim. The simulated values came within 2% of my calculations.</p><p>The output stays regulated until the load drops below about 480 Ω. I then added a potentiometer to adjust the output from 0 to 12 V.</p></div>
+<figure><img src="img/power-supply.png" width="1330" height="597" alt="Multisim circuit of a transformer, bridge rectifier, capacitor, Zener diode and potentiometer, with a meter reading 12.013 V"><figcaption>The adjustable version at full output, reading 12.01 V</figcaption></figure></div></div></section>
 
 <style>.job{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,7fr);gap:4px clamp(20px,4vw,48px);padding:22px 0;border-bottom:1px solid var(--line)}.job:first-of-type{margin-top:14px}.job h3{font-size:22px}.job span{color:var(--soft)}@media(max-width:680px){.job{grid-template-columns:minmax(0,1fr)}}</style>
 <section class="band" id="experience"><div class="in"><h2>Experience and skills</h2>
